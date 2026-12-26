@@ -27,7 +27,7 @@ jobs:
 
       - name: Extract DARK STAR
         run: |
-          unzip -o ZEXGRAM_iOS_v2.zip -d project
+          unzip -o ZEXGRAM_iOS_v2-1.zip -d project
 
       - name: Build APK
         run: |
